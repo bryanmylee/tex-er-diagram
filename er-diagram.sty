@@ -1,7 +1,10 @@
 \ProvidesPackage{er-diagram}
 
 %{{{
+% load geometry package only if it has not done yet
+\@ifpackageloaded{geometry}{}{%
 \RequirePackage[margin=0.5in]{geometry}
+}
 \renewcommand{\arraystretch}{1.1}
 
 \RequirePackage{tikz}
